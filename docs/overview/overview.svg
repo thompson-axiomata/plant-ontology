@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 908" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Plant Ontology (PO) architecture</title>
+<desc id="d">Whole plants and organs: Whole plant, Multi-tissue structure, Collective structure, Parts of organs; Tissues and cells: Plant tissue, Plant cell, Plant substance, Anatomical space; Development: Development stage</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Plant Ontology (PO)</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Plant structures and stages of development</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">1,661 classes · 13 properties</text>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Whole plants and</text>
+<text x="46.0" y="233.0" font-size="18" fill="#0c2946" font-weight="700">organs</text>
+<text x="46.0" y="256.0" font-size="13" fill="#4c5d69" font-weight="400">Structures you can see</text>
+<rect x="24" y="434.0" width="1710.0" height="152.0" rx="16" fill="#e6f0f4"/><rect x="24" y="434.0" width="6" height="152.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="468.0" font-size="18" fill="#23617a" font-weight="700">Tissues and cells</text>
+<text x="46.0" y="491.0" font-size="13" fill="#4c5d69" font-weight="400">What they are made of</text>
+<rect x="24" y="642.0" width="1710.0" height="152.0" rx="16" fill="#e2f3f1"/><rect x="24" y="642.0" width="6" height="152.0" rx="3" fill="#008881"/>
+<text x="46.0" y="676.0" font-size="18" fill="#008881" font-weight="700">Development</text>
+<text x="46.0" y="699.0" font-size="13" fill="#4c5d69" font-weight="400">When they form</text>
+<path d="M827.0 454.0L827.0 346.2Q827.0 337.2 827.0 328.2L827.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M827.0 454.0L827.0 346.2Q827.0 337.2 827.0 328.2L827.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M443.0 308.0L443.0 357.4Q443.0 366.4 452.0 366.4L746.0 366.4Q755.0 366.4 755.0 357.4L755.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M443.0 308.0L443.0 357.4Q443.0 366.4 452.0 366.4L746.0 366.4Q755.0 366.4 755.0 357.4L755.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M443.0 566.0L443.0 589.0Q443.0 598.0 452.0 598.0L782.0 598.0Q791.0 598.0 791.0 589.0L791.0 566.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M443.0 566.0L443.0 589.0Q443.0 598.0 452.0 598.0L782.0 598.0Q791.0 598.0 791.0 589.0L791.0 566.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M863.0 308.0L863.0 357.4Q863.0 366.4 872.0 366.4L1148.0 366.4Q1157.0 366.4 1157.0 357.4L1157.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M863.0 308.0L863.0 357.4Q863.0 366.4 872.0 366.4L1148.0 366.4Q1157.0 366.4 1157.0 357.4L1157.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M799.0 454.0L799.0 404.6Q799.0 395.6 790.0 395.6L488.0 395.6Q479.0 395.6 479.0 386.6L479.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M799.0 454.0L799.0 404.6Q799.0 395.6 790.0 395.6L488.0 395.6Q479.0 395.6 479.0 386.6L479.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M469.0 454.0L469.0 433.8Q469.0 424.8 478.0 424.8L782.0 424.8Q791.0 424.8 791.0 415.8L791.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M469.0 454.0L469.0 433.8Q469.0 424.8 478.0 424.8L782.0 424.8Q791.0 424.8 791.0 415.8L791.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M433.0 454.0L433.0 346.2Q433.0 337.2 424.0 337.2L416.0 337.2Q407.0 337.2 407.0 328.2L407.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M433.0 454.0L433.0 346.2Q433.0 337.2 424.0 337.2L416.0 337.2Q407.0 337.2 407.0 328.2L407.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1175.0 566.0L1175.0 621.0Q1175.0 630.0 1166.0 630.0L836.0 630.0Q827.0 630.0 827.0 621.0L827.0 566.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1175.0 566.0L1175.0 621.0Q1175.0 630.0 1166.0 630.0L836.0 630.0Q827.0 630.0 827.0 621.0L827.0 566.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1193.0 308.0L1193.0 328.2Q1193.0 337.2 1184.0 337.2L1001.0 337.2Q992.0 337.2 992.0 346.2L992.0 594.0Q992.0 598.0 996.0 598.0L996.0 598.0Q1000.0 598.0 1000.0 602.0L1000.0 662.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1193.0 308.0L1193.0 328.2Q1193.0 337.2 1184.0 337.2L1001.0 337.2Q992.0 337.2 992.0 346.2L992.0 594.0Q992.0 598.0 996.0 598.0L996.0 598.0Q1000.0 598.0 1000.0 602.0L1000.0 662.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="794.9" y="326.2" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="827.0" y="341.7" font-size="13" fill="#8a4315" text-anchor="middle">part of</text>
+<rect x="566.9" y="355.4" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="599.0" y="370.9" font-size="13" fill="#8a4315" text-anchor="middle">part of</text>
+<rect x="584.9" y="587.0" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="617.0" y="602.5" font-size="13" fill="#8a4315" text-anchor="middle">part of</text>
+<rect x="977.9" y="355.4" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1010.0" y="370.9" font-size="13" fill="#8a4315" text-anchor="middle">part of</text>
+<rect x="606.9" y="384.6" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="639.0" y="400.1" font-size="13" fill="#8a4315" text-anchor="middle">part of</text>
+<rect x="597.9" y="413.8" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="630.0" y="429.3" font-size="13" fill="#8a4315" text-anchor="middle">part of</text>
+<rect x="387.9" y="326.2" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="420.0" y="341.7" font-size="13" fill="#8a4315" text-anchor="middle">part of</text>
+<rect x="968.9" y="619.0" width="64.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1001.0" y="634.5" font-size="13" fill="#8a4315" text-anchor="middle">part of</text>
+<rect x="1032.8" y="326.2" width="119.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1092.5" y="341.7" font-size="13" fill="#8a4315" text-anchor="middle">participates in</text>
+<rect x="1423.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1423.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1435.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Whole plant</text>
+<text x="1647.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">22</text>
+<text x="1435.0" y="250.0" font-size="13.5" fill="#19242d" >plant embryo</text>
+<text x="1435.0" y="271.0" font-size="13.5" fill="#19242d" >seedling</text>
+<text x="1435.0" y="292.0" font-size="13.5" fill="#19242d" >plant spore</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Multi-tissue structure</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">230</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >plant organ</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >fruit</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >seed</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Collective structure</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">140</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >collective plant organ structure</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >collective organ part structure</text>
+<rect x="325.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M325.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="337.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Parts of organs</text>
+<text x="549.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">186</text>
+<text x="337.0" y="250.0" font-size="13.5" fill="#19242d" >cardinal organ part</text>
+<text x="337.0" y="271.0" font-size="13.5" fill="#19242d" >seed raphe</text>
+<text x="337.0" y="292.0" font-size="13.5" fill="#19242d" >seed funicle</text>
+<rect x="691.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M691.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="703.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Plant tissue</text>
+<text x="915.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">495</text>
+<text x="703.0" y="508.0" font-size="13.5" fill="#19242d" >portion of meristem tissue</text>
+<text x="703.0" y="529.0" font-size="13.5" fill="#19242d" >portion of ground tissue</text>
+<text x="703.0" y="550.0" font-size="13.5" fill="#19242d" >plant epidermis</text>
+<rect x="325.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M325.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="337.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Plant cell</text>
+<text x="549.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">206</text>
+<text x="337.0" y="508.0" font-size="13.5" fill="#19242d" >native plant cell</text>
+<text x="337.0" y="529.0" font-size="13.5" fill="#19242d" >cultured plant cell</text>
+<rect x="1423.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1423.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1435.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Plant substance</text>
+<text x="1647.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">16</text>
+<text x="1435.0" y="508.0" font-size="13.5" fill="#19242d" >plant cuticle</text>
+<text x="1435.0" y="529.0" font-size="13.5" fill="#19242d" >plant cuticle proper</text>
+<text x="1435.0" y="550.0" font-size="13.5" fill="#19242d" >cutin</text>
+<rect x="1057.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1057.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1069.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Anatomical space</text>
+<text x="1281.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">35</text>
+<text x="1069.0" y="508.0" font-size="13.5" fill="#19242d" >intercellular space</text>
+<text x="1069.0" y="529.0" font-size="13.5" fill="#19242d" >stomatal pore</text>
+<text x="1069.0" y="550.0" font-size="13.5" fill="#19242d" >canal</text>
+<rect x="874.0" y="662.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M874.0 672.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="886.0" y="685.0" font-size="15" fill="#fff" font-weight="700">Development stage</text>
+<text x="1098.0" y="685.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">296</text>
+<text x="886.0" y="716.0" font-size="13.5" fill="#19242d" >whole plant development stage</text>
+<text x="886.0" y="737.0" font-size="13.5" fill="#19242d" >multi-tissue plant structure dev…</text>
+<text x="886.0" y="758.0" font-size="13.5" fill="#19242d" >collective plant organ structure…</text>
+<text x="46.0" y="832.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 828.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="210.0" y="832.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="446.0" y="832.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 852.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="880.0" font-size="13" fill="#4c5d69" >Source: PO, repository release</text>
+</svg>

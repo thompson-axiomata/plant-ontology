@@ -45,6 +45,8 @@ The current release file of the Plant Ontology, in OWL format. All relations tha
 
 The current Release file of the Plant Ontology, in OBO format, with only the is_a and part_of relations.
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 # Ontology Editors Guide
 
 See https://github.com/Planteome/plant-ontology/blob/master/README-po-editors.md 
