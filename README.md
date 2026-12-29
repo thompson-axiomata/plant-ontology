@@ -1,8 +1,12 @@
-## Plant Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Plant Ontology · Independent study guide
 
 [Explore Plant Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#po-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/po/) · [Publisher resource](https://obofoundry.org/ontology/po.html)
 
 2026-01-09 · Planteome. Release OWL. Imported taxon and relation files are not included. [Publisher download](https://raw.githubusercontent.com/Planteome/plant-ontology/31f361e9d21789132bb70599dd9ce4f7457b7ce4/po.owl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Plant Ontology (PO) architecture: whole plants and organs, tissues and cells, development"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/plant-ontology/"><img src="https://raw.githubusercontent.com/thompson-axiomata/plant-ontology/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Plant Ontology, 32 of its best-connected classes"></a></p>
 
